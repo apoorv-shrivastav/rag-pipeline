@@ -1,0 +1,7 @@
+{"question": "What is Acme Corp's standard refund window?", "relevant_sources": ["sample_docs/policies.md"], "ground_truth": "Acme offers a 30-day refund window from the date of purchase."}
+{"question": "Who is the CEO of Acme Corp?", "relevant_sources": ["sample_docs/about.md"], "ground_truth": "Jane Doe is the CEO of Acme Corp."}
+{"question": "How does Acme handle data deletion requests?", "relevant_sources": ["sample_docs/security.md"], "ground_truth": "Acme processes data deletion requests within 30 days."}
+{"question": "What products does Acme sell?", "relevant_sources": ["sample_docs/products.md", "sample_docs/about.md"], "ground_truth": "Acme sells three products: Acme Forge, Acme Gear, and Acme Lens."}
+{"question": "Does Acme support single sign-on?", "relevant_sources": ["sample_docs/security.md"], "ground_truth": "Yes, Acme supports SSO via SAML 2.0 and OIDC."}
+{"question": "When was Acme Corp founded?", "relevant_sources": ["sample_docs/about.md"], "ground_truth": "Acme Corp was founded in 2014."}
+{"question": "What SLA does Acme offer for the Forge product?", "relevant_sources": ["sample_docs/products.md"], "ground_truth": "Acme Forge has a 99.95% uptime SLA on its enterprise plan."}
